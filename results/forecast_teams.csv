@@ -1,0 +1,81 @@
+comp,team,goals,shot_xg,next_ten_xg,future
+La Liga,Sevilla,0.2632,0.5396,0.2475,-0.2105
+La Liga,Levante UD,-0.9474,-0.3925,-0.3804,-0.7895
+La Liga,Granada,-0.8421,-0.6618,-0.3618,-0.3684
+La Liga,Villarreal,0.5263,-0.1406,-0.1807,-0.0526
+La Liga,Real Madrid,1.7895,0.8713,0.7666,2.2105
+La Liga,Real Sociedad,-0.2632,0.3713,0.1637,0.1053
+La Liga,RC Deportivo La Coruña,0.1579,0.0069,-0.1584,-1.0
+La Liga,Getafe,-0.3158,-0.1457,-0.362,-1.2632
+La Liga,Espanyol,-0.6842,-0.5497,-0.3046,-1.1053
+La Liga,Málaga,-0.0526,0.0238,0.061,0.2105
+La Liga,Real Betis,-0.7895,-0.3907,-0.3718,-0.1579
+La Liga,Celta Vigo,0.0526,0.1047,0.3586,-0.4737
+La Liga,Barcelona,1.8421,1.1116,1.2546,2.5263
+La Liga,Atlético Madrid,1.0,0.6276,0.3768,1.3684
+La Liga,Las Palmas,-0.4211,-0.6664,-0.2192,0.0
+La Liga,Sporting Gijón,-0.8947,-0.5057,-0.6184,-0.2632
+La Liga,Eibar,0.3684,0.0095,-0.0853,-1.0
+La Liga,Rayo Vallecano,-1.1579,-0.5098,-0.0912,0.0526
+La Liga,Valencia,0.2105,-0.1877,-0.2258,-0.3158
+La Liga,Athletic Club,0.2632,0.4516,0.1553,0.4211
+Ligue 1,Stade de Reims,-0.2632,-0.1715,-0.1675,-0.4211
+Ligue 1,AS Monaco,0.1053,0.154,0.1992,0.2632
+Ligue 1,Lille,0.1053,0.088,0.191,0.5263
+Ligue 1,Olympique de Marseille,0.3684,0.473,0.3954,-0.0526
+Ligue 1,OGC Nice,0.4737,-0.0902,0.0243,0.4211
+Ligue 1,Rennes,0.2105,0.1556,-0.0786,-0.3158
+Ligue 1,Toulouse,-0.6316,0.2421,-0.0696,0.1053
+Ligue 1,Stade Malherbe Caen,-0.0526,0.0265,-0.2746,-0.6316
+Ligue 1,Guingamp,-0.5263,-0.0451,-0.2212,0.0526
+Ligue 1,Nantes,-0.1579,-0.1608,-0.1589,-0.4211
+Ligue 1,Lorient,0.0526,-0.4579,-0.1184,-0.6316
+Ligue 1,Montpellier,-0.1579,0.1457,0.0366,0.2632
+Ligue 1,Lyon,0.0,0.141,0.4842,1.2632
+Ligue 1,Bordeaux,-0.2778,-0.1236,0.1376,-0.2105
+Ligue 1,Troyes,-1.3889,-0.7214,-0.5135,-1.4737
+Ligue 1,Paris Saint-Germain,2.0,1.1559,1.0384,2.3684
+Ligue 1,Saint-Étienne,-0.0556,0.0085,0.1092,0.4211
+Ligue 1,Angers,0.3158,-0.091,-0.2386,-0.2105
+Ligue 1,Bastia,-0.1667,-0.5727,-0.441,-0.1053
+Ligue 1,Gazélec Ajaccio,-0.1667,-0.3524,-0.3271,-1.0
+Premier League,Aston Villa,-1.0,-0.4546,-0.2955,-1.5789
+Premier League,Leicester City,0.6316,0.0604,-0.0889,1.0526
+Premier League,Watford,0.2105,0.0463,-0.1392,-0.7368
+Premier League,AFC Bournemouth,-0.6316,-0.1744,0.0207,-0.5263
+Premier League,Manchester City,0.8947,0.694,0.7746,0.6842
+Premier League,Chelsea,-0.3158,0.1277,0.4368,0.6316
+Premier League,West Ham United,0.2632,-0.1732,-0.28,0.4737
+Premier League,Everton,0.3684,0.2105,0.2164,-0.1579
+Premier League,Sunderland,-1.0,-0.6986,-0.8156,0.2632
+Premier League,Stoke City,0.0526,-0.2438,-0.2696,-0.7895
+Premier League,Swansea City,-0.4211,-0.063,-0.093,-0.1053
+Premier League,Norwich City,-0.5263,-0.3973,-0.3259,-0.9474
+Premier League,Newcastle United,-0.7895,-0.6405,-0.6808,-0.3158
+Premier League,Arsenal,0.7895,0.8453,0.6039,0.7368
+Premier League,Liverpool,0.0,0.5069,0.3576,0.6842
+Premier League,West Bromwich Albion,-0.3158,-0.3626,-0.496,-0.4211
+Premier League,Tottenham Hotspur,0.9474,0.4599,0.4025,0.8421
+Premier League,Southampton,0.1579,0.3516,0.1665,0.7895
+Premier League,Crystal Palace,0.3684,-0.4049,-0.1133,-1.0
+Premier League,Manchester United,0.3158,0.3104,0.6186,0.4211
+Serie A,Genoa,-0.3684,-0.1243,-0.0047,0.2105
+Serie A,Carpi,-0.8947,-0.2073,-0.5487,-0.1579
+Serie A,Palermo,-0.5263,-0.3692,-0.3064,-0.8947
+Serie A,Sassuolo,0.2105,-0.0469,-0.0664,0.2632
+Serie A,Chievo,0.2105,-0.1188,-0.2065,-0.3158
+Serie A,AS Roma,0.7368,0.5519,0.4599,1.4737
+Serie A,Lazio,-0.2105,0.0325,0.2553,0.2105
+Serie A,AC Milan,0.1053,0.3745,0.2319,0.2105
+Serie A,Juventus,0.9474,0.9375,0.5723,1.9474
+Serie A,Empoli,0.0526,-0.1944,0.0151,-0.5263
+Serie A,Inter Milan,0.6316,0.1378,0.2307,0.0
+Serie A,Napoli,1.2105,0.6899,0.8302,1.3158
+Serie A,Fiorentina,0.9474,0.4449,0.7214,0.0
+Serie A,Atalanta,-0.1579,-0.1732,-0.1957,-0.1579
+Serie A,Frosinone,-1.1053,-0.8659,-0.7477,-1.0526
+Serie A,Hellas Verona,-1.0,-0.5001,-0.3794,-0.5263
+Serie A,Sampdoria,-0.1053,-0.5416,-0.3615,-0.5789
+Serie A,Torino,0.0526,0.2014,-0.0361,-0.2105
+Serie A,Udinese,-0.4737,0.2169,-0.1885,-0.8421
+Serie A,Bologna,-0.2632,-0.4671,-0.2724,-0.3684

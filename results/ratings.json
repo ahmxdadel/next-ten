@@ -1,0 +1,578 @@
+{
+ "tournaments": {
+  "African Cup of Nations 2023": [
+   {
+    "name": "Simon Adingra",
+    "team": "Côte d'Ivoire",
+    "pos": "WM",
+    "minutes": 293,
+    "per90": 0.287
+   },
+   {
+    "name": "Mohamed Hany Gamal Eldemerdash",
+    "team": "Egypt",
+    "pos": "FB",
+    "minutes": 292,
+    "per90": 0.204
+   },
+   {
+    "name": "Meschak Elia",
+    "team": "Congo DR",
+    "pos": "WM",
+    "minutes": 424,
+    "per90": 0.201
+   },
+   {
+    "name": "Alfredo Kulembe Ribeiro",
+    "team": "Angola",
+    "pos": "MF",
+    "minutes": 382,
+    "per90": 0.2
+   },
+   {
+    "name": "Achraf Hakimi Mouh",
+    "team": "Morocco",
+    "pos": "FB",
+    "minutes": 396,
+    "per90": 0.181
+   },
+   {
+    "name": "Jacinto Muondo Dala",
+    "team": "Angola",
+    "pos": "FW",
+    "minutes": 395,
+    "per90": 0.166
+   },
+   {
+    "name": "Morgan Guilavogui",
+    "team": "Guinea",
+    "pos": "WM",
+    "minutes": 283,
+    "per90": 0.16
+   },
+   {
+    "name": "Kalidou Koulibaly",
+    "team": "Senegal",
+    "pos": "CB",
+    "minutes": 416,
+    "per90": 0.153
+   },
+   {
+    "name": "Hamari Traoré",
+    "team": "Mali",
+    "pos": "FB",
+    "minutes": 513,
+    "per90": 0.143
+   },
+   {
+    "name": "Ademola Lookman",
+    "team": "Nigeria",
+    "pos": "WM",
+    "minutes": 566,
+    "per90": 0.142
+   }
+  ],
+  "Copa America 2024": [
+   {
+    "name": "Lionel Andrés Messi Cuccittini",
+    "team": "Argentina",
+    "pos": "FW",
+    "minutes": 449,
+    "per90": 0.29
+   },
+   {
+    "name": "James David Rodríguez Rubio",
+    "team": "Colombia",
+    "pos": "WM",
+    "minutes": 464,
+    "per90": 0.286
+   },
+   {
+    "name": "Ismael Koné",
+    "team": "Canada",
+    "pos": "MF",
+    "minutes": 334,
+    "per90": 0.224
+   },
+   {
+    "name": "Ángel Fabián Di María Hernández",
+    "team": "Argentina",
+    "pos": "WM",
+    "minutes": 359,
+    "per90": 0.21
+   },
+   {
+    "name": "Mathías Olivera Miramontes",
+    "team": "Uruguay",
+    "pos": "CB",
+    "minutes": 390,
+    "per90": 0.205
+   },
+   {
+    "name": "Federico Santiago Valverde Dipetta",
+    "team": "Uruguay",
+    "pos": "MF",
+    "minutes": 555,
+    "per90": 0.198
+   },
+   {
+    "name": "Antonee Robinson",
+    "team": "United States",
+    "pos": "FB",
+    "minutes": 287,
+    "per90": 0.189
+   },
+   {
+    "name": "Nahuel Adolfo Ferraresi Hernández",
+    "team": "Venezuela",
+    "pos": "CB",
+    "minutes": 289,
+    "per90": 0.187
+   },
+   {
+    "name": "Yordan Hernando Osorio Paredes",
+    "team": "Venezuela",
+    "pos": "CB",
+    "minutes": 378,
+    "per90": 0.157
+   },
+   {
+    "name": "Omar Federico Alderete Fernández",
+    "team": "Paraguay",
+    "pos": "CB",
+    "minutes": 289,
+    "per90": 0.141
+   }
+  ],
+  "FIFA World Cup 2022": [
+   {
+    "name": "Kevin De Bruyne",
+    "team": "Belgium",
+    "pos": "WM",
+    "minutes": 286,
+    "per90": 0.312
+   },
+   {
+    "name": "Joshua Kimmich",
+    "team": "Germany",
+    "pos": "FB",
+    "minutes": 296,
+    "per90": 0.264
+   },
+   {
+    "name": "Marcos Aoás Corrêa",
+    "team": "Brazil",
+    "pos": "CB",
+    "minutes": 458,
+    "per90": 0.238
+   },
+   {
+    "name": "Rodrigo Hernández Cascante",
+    "team": "Spain",
+    "pos": "CB",
+    "minutes": 417,
+    "per90": 0.236
+   },
+   {
+    "name": "Antoine Griezmann",
+    "team": "France",
+    "pos": "WM",
+    "minutes": 588,
+    "per90": 0.228
+   },
+   {
+    "name": "Ismaïla Sarr",
+    "team": "Senegal",
+    "pos": "WM",
+    "minutes": 366,
+    "per90": 0.207
+   },
+   {
+    "name": "Piotr Zieliński",
+    "team": "Poland",
+    "pos": "MF",
+    "minutes": 346,
+    "per90": 0.202
+   },
+   {
+    "name": "Lionel Andrés Messi Cuccittini",
+    "team": "Argentina",
+    "pos": "WM",
+    "minutes": 739,
+    "per90": 0.199
+   },
+   {
+    "name": "Young-Gwon Kim",
+    "team": "South Korea",
+    "pos": "CB",
+    "minutes": 373,
+    "per90": 0.193
+   },
+   {
+    "name": "Jamal Musiala",
+    "team": "Germany",
+    "pos": "WM",
+    "minutes": 275,
+    "per90": 0.185
+   }
+  ],
+  "UEFA Euro 2024": [
+   {
+    "name": "Toni Kroos",
+    "team": "Germany",
+    "pos": "MF",
+    "minutes": 492,
+    "per90": 0.29
+   },
+   {
+    "name": "Lamine Yamal Nasraoui Ebana",
+    "team": "Spain",
+    "pos": "WM",
+    "minutes": 516,
+    "per90": 0.23
+   },
+   {
+    "name": "Cody Mathès Gakpo",
+    "team": "Netherlands",
+    "pos": "WM",
+    "minutes": 550,
+    "per90": 0.204
+   },
+   {
+    "name": "Dominik Szoboszlai",
+    "team": "Hungary",
+    "pos": "WM",
+    "minutes": 294,
+    "per90": 0.199
+   },
+   {
+    "name": "Roland Sallai",
+    "team": "Hungary",
+    "pos": "WM",
+    "minutes": 286,
+    "per90": 0.197
+   },
+   {
+    "name": "Aymeric Laporte",
+    "team": "Spain",
+    "pos": "CB",
+    "minutes": 554,
+    "per90": 0.19
+   },
+   {
+    "name": "Tijjani Reijnders",
+    "team": "Netherlands",
+    "pos": "MF",
+    "minutes": 519,
+    "per90": 0.175
+   },
+   {
+    "name": "Joshua Kimmich",
+    "team": "Germany",
+    "pos": "FB",
+    "minutes": 506,
+    "per90": 0.169
+   },
+   {
+    "name": "Kylian Mbappé Lottin",
+    "team": "France",
+    "pos": "FW",
+    "minutes": 480,
+    "per90": 0.164
+   },
+   {
+    "name": "Nicholas Williams Arthuer",
+    "team": "Spain",
+    "pos": "WM",
+    "minutes": 504,
+    "per90": 0.161
+   }
+  ],
+  "UEFA Women's Euro 2025": [
+   {
+    "name": "Johanna Rytting-Kaneryd",
+    "team": "Sweden Women's",
+    "pos": "WM",
+    "minutes": 375,
+    "per90": 0.386
+   },
+   {
+    "name": "Kosovare Asllani",
+    "team": "Sweden Women's",
+    "pos": "WM",
+    "minutes": 280,
+    "per90": 0.327
+   },
+   {
+    "name": "Klara Bühl",
+    "team": "Germany Women's",
+    "pos": "WM",
+    "minutes": 524,
+    "per90": 0.295
+   },
+   {
+    "name": "Chloe Kelly",
+    "team": "England Women's",
+    "pos": "WM",
+    "minutes": 278,
+    "per90": 0.287
+   },
+   {
+    "name": "Lauren James",
+    "team": "England Women's",
+    "pos": "WM",
+    "minutes": 393,
+    "per90": 0.281
+   },
+   {
+    "name": "Patricia Guijarro Gutiérrez",
+    "team": "Spain Women's",
+    "pos": "MF",
+    "minutes": 614,
+    "per90": 0.253
+   },
+   {
+    "name": "Sveindís Jane Jónsdóttir",
+    "team": "Iceland Women's",
+    "pos": "WM",
+    "minutes": 290,
+    "per90": 0.252
+   },
+   {
+    "name": "María Francesca Caldentey Oliver",
+    "team": "Spain Women's",
+    "pos": "WM",
+    "minutes": 511,
+    "per90": 0.245
+   },
+   {
+    "name": "Esther Gonzalez Rodríguez",
+    "team": "Spain Women's",
+    "pos": "FW",
+    "minutes": 388,
+    "per90": 0.243
+   },
+   {
+    "name": "Laia Aleixandri López",
+    "team": "Spain Women's",
+    "pos": "CB",
+    "minutes": 406,
+    "per90": 0.221
+   }
+  ],
+  "Women's World Cup 2023": [
+   {
+    "name": "Hildah Tholakele Magaia",
+    "team": "South Africa Women's",
+    "pos": "WM",
+    "minutes": 338,
+    "per90": 0.329
+   },
+   {
+    "name": "Sherida Spitse",
+    "team": "Netherlands Women's",
+    "pos": "CB",
+    "minutes": 447,
+    "per90": 0.299
+   },
+   {
+    "name": "Teresa Abelleira Dueñas",
+    "team": "Spain Women's",
+    "pos": "MF",
+    "minutes": 637,
+    "per90": 0.29
+   },
+   {
+    "name": "Alex Greenwood",
+    "team": "England Women's",
+    "pos": "CB",
+    "minutes": 716,
+    "per90": 0.279
+   },
+   {
+    "name": "Rafaelle Leone Carvalho Souza",
+    "team": "Brazil Women's",
+    "pos": "CB",
+    "minutes": 294,
+    "per90": 0.231
+   },
+   {
+    "name": "Jun Endo",
+    "team": "Japan Women's",
+    "pos": "FB",
+    "minutes": 312,
+    "per90": 0.201
+   },
+   {
+    "name": "Ona Batlle Pascual",
+    "team": "Spain Women's",
+    "pos": "FB",
+    "minutes": 647,
+    "per90": 0.195
+   },
+   {
+    "name": "Olga  Carmona García",
+    "team": "Spain Women's",
+    "pos": "FB",
+    "minutes": 478,
+    "per90": 0.192
+   },
+   {
+    "name": "Aoba Fujino",
+    "team": "Japan Women's",
+    "pos": "WM",
+    "minutes": 379,
+    "per90": 0.188
+   },
+   {
+    "name": "Hinata Miyazawa",
+    "team": "Japan Women's",
+    "pos": "WM",
+    "minutes": 352,
+    "per90": 0.186
+   }
+  ]
+ },
+ "forecast": {
+  "teams": 80,
+  "r": {
+   "goals": [
+    0.702800821609462,
+    0.5096299878435555,
+    0.8149240161765526
+   ],
+   "shot_xg": [
+    0.7486719372097871,
+    0.6069940916786796,
+    0.8396128618474807
+   ],
+   "next_ten_xg": [
+    0.7495210798638867,
+    0.6089579436710771,
+    0.8463217915193356
+   ]
+  },
+  "next_ten_minus_goals": [
+   0.04672025825442472,
+   -0.04343485068071558,
+   0.16964891367160884
+  ],
+  "next_ten_minus_shot_xg": [
+   0.0008491426540996327,
+   -0.07274387959423413,
+   0.07666603049222517
+  ]
+ },
+ "reliability": {
+  "players": 987,
+  "overall": 0.6715725991856669,
+  "within_position": 0.5304910333523154
+ },
+ "leagues_1516": [
+  {
+   "name": "Ángel Fabián Di María Hernández",
+   "team": "Paris Saint-Germain",
+   "pos": "WM",
+   "minutes": 2082,
+   "per90": 0.352
+  },
+  {
+   "name": "Lionel Andrés Messi Cuccittini",
+   "team": "Barcelona",
+   "pos": "WM",
+   "minutes": 2832,
+   "per90": 0.351
+  },
+  {
+   "name": "Santiago Cazorla González",
+   "team": "Arsenal",
+   "pos": "WM",
+   "minutes": 1344,
+   "per90": 0.35
+  },
+  {
+   "name": "Mesut Özil",
+   "team": "Arsenal",
+   "pos": "WM",
+   "minutes": 3146,
+   "per90": 0.312
+  },
+  {
+   "name": "Francesc Fàbregas i Soler",
+   "team": "Chelsea",
+   "pos": "WM",
+   "minutes": 3059,
+   "per90": 0.292
+  },
+  {
+   "name": "Toni Kroos",
+   "team": "Real Madrid",
+   "pos": "MF",
+   "minutes": 2833,
+   "per90": 0.281
+  },
+  {
+   "name": "Dimitri Payet",
+   "team": "West Ham United",
+   "pos": "WM",
+   "minutes": 2701,
+   "per90": 0.274
+  },
+  {
+   "name": "Andrés Iniesta Luján",
+   "team": "Barcelona",
+   "pos": "MF",
+   "minutes": 2323,
+   "per90": 0.244
+  },
+  {
+   "name": "Luka Modrić",
+   "team": "Real Madrid",
+   "pos": "MF",
+   "minutes": 2696,
+   "per90": 0.242
+  },
+  {
+   "name": "Gareth Frank Bale",
+   "team": "Real Madrid",
+   "pos": "WM",
+   "minutes": 1785,
+   "per90": 0.236
+  },
+  {
+   "name": "Yevhen Konoplyanka",
+   "team": "Sevilla",
+   "pos": "WM",
+   "minutes": 1716,
+   "per90": 0.235
+  },
+  {
+   "name": "Neymar da Silva Santos Junior",
+   "team": "Barcelona",
+   "pos": "WM",
+   "minutes": 3162,
+   "per90": 0.232
+  },
+  {
+   "name": "Dušan Tadić",
+   "team": "Southampton",
+   "pos": "WM",
+   "minutes": 2354,
+   "per90": 0.228
+  },
+  {
+   "name": "Jorge Luiz Frello Filho",
+   "team": "Napoli",
+   "pos": "MF",
+   "minutes": 3032,
+   "per90": 0.227
+  },
+  {
+   "name": "Abdelaziz Barrada",
+   "team": "Olympique de Marseille",
+   "pos": "MF",
+   "minutes": 1484,
+   "per90": 0.226
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{'epoch': 0, 'train': 0.04351, 'val': 0.04346, 'minutes': 3.63694}
+{'epoch': 1, 'train': 0.04167, 'val': 0.04147, 'minutes': 7.4917}
+{'epoch': 2, 'train': 0.0417, 'val': 0.04125, 'minutes': 11.75425}
+{'epoch': 3, 'train': 0.04158, 'val': 0.04116, 'minutes': 16.1204}
+{'epoch': 4, 'train': 0.04138, 'val': 0.04111, 'minutes': 19.81124}
+{'epoch': 5, 'train': 0.04122, 'val': 0.04108, 'minutes': 22.97969}
+{'epoch': 6, 'train': 0.04126, 'val': 0.04106, 'minutes': 26.42259}
+{'epoch': 7, 'train': 0.0412, 'val': 0.04105, 'minutes': 29.89352}

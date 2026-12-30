@@ -1,0 +1,4 @@
+score gbdt rounds 236 val 0.060455680404183136
+score gbdt+xg rounds 346 val 0.060406902706731255
+concede gbdt rounds 112 val 0.02122674378911584
+concede gbdt+xg rounds 164 val 0.021183042437828276

@@ -1,0 +1,9 @@
+data/
+logs/
+models/*
+!models/nextten.pt
+!models/nextten.json
+!models/gbdt_xg_*.txt
+__pycache__/
+*.egg-info/
+.pytest_cache/
